@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "question": "Walk me through how you got into tech sales — what drew you to it?",
+    "tip": "Anchor this in a real moment, not a generic reason. Interviewers remember specifics, not motivational lines.",
+    "category": "transition-story"
+  },
+  {
+    "id": 2,
+    "question": "Tell me about the last deal you're proud of. What made it work?",
+    "tip": "Structure it: the obstacle, what you did differently, the outcome in numbers if you have them.",
+    "category": "strengths"
+  },
+  {
+    "id": 3,
+    "question": "What's your process for qualifying a lead before you invest real time in it?",
+    "tip": "Name your actual framework (BANT, MEDDIC, or your own) — vague answers here read as inexperience.",
+    "category": "strengths"
+  },
+  {
+    "id": 4,
+    "question": "Describe a time you lost a deal you thought you had. What happened?",
+    "tip": "Own the miss honestly, then pivot fast to what you changed afterward. That pivot is the real answer.",
+    "category": "failure"
+  },
+  {
+    "id": 5,
+    "question": "How do you handle a prospect who goes quiet after a promising call?",
+    "tip": "Give a concrete follow-up cadence, not just 'I stay persistent.' Specifics build credibility.",
+    "category": "strengths"
+  },
+  {
+    "id": 6,
+    "question": "Tell me about a time you had to sell something you weren't fully convinced by yourself.",
+    "tip": "It's okay to admit tension here — talk about how you found the genuine value angle instead of faking enthusiasm.",
+    "category": "culture-fit"
+  },
+  {
+    "id": 7,
+    "question": "How do you keep yourself motivated during a slow quarter?",
+    "tip": "Interviewers are listening for self-management, not just optimism. Mention a concrete habit or routine.",
+    "category": "motivation"
+  },
+  {
+    "id": 8,
+    "question": "Describe a time you disagreed with your manager about a deal strategy. What did you do?",
+    "tip": "Show you can push back respectfully and still align on a decision — that balance is what they're testing for.",
+    "category": "leadership"
+  },
+  {
+    "id": 9,
+    "question": "What tech stack or tools have you used to manage your pipeline, and what did you like or dislike?",
+    "tip": "Be honest about gaps — tech sales interviewers respect 'I haven't used X but I picked up Y fast.'",
+    "category": "strengths"
+  },
+  {
+    "id": 10,
+    "question": "Tell me about a time you had to learn a technical product quickly to sell it credibly.",
+    "tip": "This is where a tech pivot story shines — show the learning process, not just the end result.",
+    "category": "transition-story"
+  },
+  {
+    "id": 11,
+    "question": "How do you handle rejection after a string of 'no's in a row?",
+    "tip": "Don't just say 'I move on' — describe the actual mental reset or process you use.",
+    "category": "motivation"
+  },
+  {
+    "id": 12,
+    "question": "Describe a time you had to collaborate with product or engineering to close a deal.",
+    "tip": "Tech sales interviewers love cross-functional stories — it signals you won't operate in a silo.",
+    "category": "culture-fit"
+  },
+  {
+    "id": 13,
+    "question": "What does success look like for you a year into this role?",
+    "tip": "Tie it to both a number (quota, pipeline) and a skill you want to build — shows ambition with substance.",
+    "category": "motivation"
+  },
+  {
+    "id": 14,
+    "question": "Tell me about a time you mentored or helped a newer teammate hit their numbers.",
+    "tip": "Even without a formal title, small moments of helping others count as leadership — use one.",
+    "category": "leadership"
+  },
+  {
+    "id": 15,
+    "question": "Why this company, and why now?",
+    "tip": "Reference something specific about their product or market position — generic answers are the easiest to spot.",
+    "category": "culture-fit"
+  }
+]

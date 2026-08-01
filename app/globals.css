@@ -8,8 +8,7 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-lora);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,4 +22,33 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes fly-across {
+  0% {
+    bottom: -10%;
+    left: -10%;
+    opacity: 0;
+    transform: scale(0.4) rotate(0deg);
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    bottom: 105%;
+    left: 105%;
+    opacity: 0;
+    transform: scale(1.6) rotate(25deg);
+  }
+}
+
+.fly-icon {
+  position: fixed;
+  font-size: 4rem;
+  pointer-events: none;
+  z-index: 9999;
+  animation: fly-across 800ms ease-out forwards;
 }
